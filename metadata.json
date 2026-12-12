@@ -1,0 +1,6 @@
+{
+  "name": "hola Granola",
+  "description": "An interactive 3D artisanal granola customizer set in a sunlit kitchen where you mix ingredients into a ceramic bowl, preview nutrition, and pack your custom hola Granola blend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
